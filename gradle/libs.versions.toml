@@ -14,6 +14,8 @@ zeroize = "0.1.1"
 sha1 = "0.1.2"
 serdeCore = "0.1.11"
 
+androidxTestRunner = "1.7.0"
+
 [plugins]
 android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "androidKmp" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
@@ -35,6 +37,8 @@ log-kotlin = { module = "io.github.kotlinmania:log-kotlin", version.ref = "log" 
 zeroize-kotlin = { module = "io.github.kotlinmania:zeroize-kotlin", version.ref = "zeroize" }
 sha1-kotlin = { module = "io.github.kotlinmania:sha1-kotlin", version.ref = "sha1" }
 serde-core = { module = "io.github.kotlinmania:serde-core", version.ref = "serdeCore" }
+
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
 
 [bundles]
 tiny-http-kotlin-commonMain = [
